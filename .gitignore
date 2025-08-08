@@ -1,0 +1,9 @@
+/target
+.env
+1.rs
+examples/
+deploy_and_test.sh
+TESTING.md
+README.md
+.cargo/
+.github/
